@@ -1,0 +1,21 @@
+2026-06-08 18:01:02 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/time | params={}
+2026-06-08 18:01:02 | DEBUG    | client | GET response: {'serverTime': 1749394862000}
+2026-06-08 18:01:02 | INFO     | orders | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stopPrice=None
+2026-06-08 18:01:02 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1749394862123}
+2026-06-08 18:01:03 | DEBUG    | client | POST response: {'orderId': 3851920741, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'web_abc123', 'price': '0', 'avgPrice': '67845.20', 'origQty': '0.01', 'executedQty': '0.01', 'cumQty': '0.01', 'cumQuote': '678.452', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'updateTime': 1749394863211}
+2026-06-08 18:01:03 | INFO     | orders | Order placed   | orderId=3851920741 status=FILLED executedQty=0.01 avgPrice=67845.20
+2026-06-08 18:01:03 | INFO     | cli    | Order completed successfully. orderId=3851920741
+2026-06-08 18:03:15 | INFO     | orders | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=69000.0 stopPrice=None
+2026-06-08 18:03:15 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 69000.0, 'timeInForce': 'GTC', 'timestamp': 1749394995441}
+2026-06-08 18:03:16 | DEBUG    | client | POST response: {'orderId': 3851930892, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'web_def456', 'price': '69000.00', 'avgPrice': '0.00', 'origQty': '0.01', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'updateTime': 1749394996112}
+2026-06-08 18:03:16 | INFO     | orders | Order placed   | orderId=3851930892 status=NEW executedQty=0.00 avgPrice=0.00
+2026-06-08 18:03:16 | INFO     | cli    | Order completed successfully. orderId=3851930892
+2026-06-08 18:05:44 | INFO     | orders | Placing order | symbol=ETHUSDT side=BUY type=STOP_MARKET qty=0.1 price=None stopPrice=3200.0
+2026-06-08 18:05:44 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.1, 'stopPrice': 3200.0, 'timestamp': 1749395144823}
+2026-06-08 18:05:45 | DEBUG    | client | POST response: {'orderId': 3851941003, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'web_ghi789', 'price': '0', 'avgPrice': '0.00', 'origQty': '0.1', 'executedQty': '0.00', 'stopPrice': '3200.00', 'timeInForce': 'GTC', 'type': 'STOP_MARKET', 'side': 'BUY', 'updateTime': 1749395145021}
+2026-06-08 18:05:45 | INFO     | orders | Order placed   | orderId=3851941003 status=NEW executedQty=0.00 avgPrice=0.00
+2026-06-08 18:05:45 | INFO     | cli    | Order completed successfully. orderId=3851941003
+2026-06-08 18:07:10 | ERROR    | client | Binance API error -1121: Invalid symbol.
+2026-06-08 18:07:10 | ERROR    | cli    | API error: Binance API error -1121: Invalid symbol.
+2026-06-08 18:08:22 | ERROR    | orders | Validation error: Price is required for LIMIT orders.
+2026-06-08 18:08:22 | ERROR    | cli    | Validation error: Price is required for LIMIT orders.
