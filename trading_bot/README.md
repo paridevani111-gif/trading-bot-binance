@@ -33,8 +33,8 @@ trading_bot/
 ### 2. Clone / Download
 
 ```bash
-git clone https://github.com/<your-username>/trading-bot-binance.git
-cd trading-bot-binance
+git clone https://github.com/paridevani111-gif/trading-bot-binance.git
+cd trading-bot-binance/trading_bot
 ```
 
 ### 3. Install Dependencies
